@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3ef091/T/v1
+canonical_location: https://kanripo.org/bkk/KR3ef091/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金匱要略淺註補正
+  identifiers:
+    krp: KR3ef091
+  tags:
+    kr-categories: KR3ef
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ef091.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3ef091_001-T.yaml, hash: 'sha256:8ecca93f76346b4cead08fda69af67f1a7be63122178de1243abdb76bb410d25'}
+table_of_contents: []
+hash: sha256:b8eb5d842d5fd445aaa53964439401874d303514b6f64ed85566ef0d40ab24b7

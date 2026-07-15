@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ef091/v1
 canonical_location: https://kanripo.org/bkk/KR3ef091/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 金匱要略淺註補正
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ef091_001.yaml
     hash: sha256:8ecca93f76346b4cead08fda69af67f1a7be63122178de1243abdb76bb410d25
 table_of_contents: []
-hash: sha256:87af4df5a335f00b2d0070362154384d0f91c80b3f7e62809ab57c5f165e49f0
+hash: sha256:e93f2ad1480cf84d39d4d7ae40c149b2da9cdc4155427c7b05df99b93abc1908
